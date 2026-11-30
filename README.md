@@ -29,4 +29,4 @@ Required Dataset: min_fry_traps.rds
 
 Required Datasets: min_viterbi.RDS, min_metadata.RDS, min_nodes.csv
 
-Prior to these scripts, positions with high HPE were filtered, predicted total length was calculated using the von Bertalanffy growth curve, and analyses were completed to check that our sample was representative of a broader Lake Erie lake trout dataset. Localized abiotic data (water temperature, photoperiod, lunar phase, wind speed, bottom water speed, and cloud cover) were also obtained. Please refer to the full manuscript for further details and data sources.
+**Note:** Prior to these scripts, positions with high HPE were filtered, predicted total length was calculated using the von Bertalanffy growth curve, and analyses were completed to check that our sample was representative of a broader Lake Erie lake trout dataset. Localized abiotic data (water temperature, photoperiod, lunar phase, wind speed, bottom water speed, and cloud cover) were also obtained. Please refer to the full manuscript for further details and data sources.
